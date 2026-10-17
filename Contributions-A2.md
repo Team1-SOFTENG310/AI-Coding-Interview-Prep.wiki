@@ -4,11 +4,12 @@ Contributions made by Group 2 during Assignment 2. For Group 1's work in Assignm
 
 Add each item with the PR and issue it relates to, e.g. `Short description (PR #70, Issue #68)`.
 
-### Name (@github-username)
+### Jason Huang (@Shio-y)
 * **Code Contributions:**
-    *
+    * Interview history summary persistence and dashboard screen (PR #99, Issue #38)
+    * Logout and retrun bug(PR #85, Issue #76)
 * **Other Contributions:**
-    *
+    * Added some of the new issues we decided on to issues tab.
 
 ### Name (@github-username)
 * **Code Contributions:**
