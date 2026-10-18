@@ -18,11 +18,14 @@ Add each item with the PR and issue it relates to, e.g. `Short description (PR #
 * **Other Contributions:**
     * Reviewed teammates' pull requests and provided feedback 
 
-### Name (@github-username)
+### Suah Kim (@mirosgithub)
 * **Code Contributions:**
-    *
+    * PR [#86](https://github.com/Team1-SOFTENG310/AI-Coding-Interview-Prep/pull/86): implemented registration validation for usernames and passwords.
+    * PR [#98](https://github.com/Team1-SOFTENG310/AI-Coding-Interview-Prep/pull/98): investigated and fixed voice transcription related bugs.
 * **Other Contributions:**
-    *
+    * Issues #1 to #9: copied original upstream issues across to team fork.
+    * PR [#91](https://github.com/Team1-SOFTENG310/AI-Coding-Interview-Prep/pull/91): reviewed, identified bugs and approved after fixes.
+    * PR [#95](https://github.com/Team1-SOFTENG310/AI-Coding-Interview-Prep/pull/95): reviewed and approved.
 
 ### Name (@github-username)
 * **Code Contributions:**
