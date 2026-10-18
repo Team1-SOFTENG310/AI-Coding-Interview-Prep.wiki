@@ -11,11 +11,12 @@ Add each item with the PR and issue it relates to, e.g. `Short description (PR #
 * **Other Contributions:**
     * Added some of the new issues we decided on to issues tab.
 
-### Name (@github-username)
+### Name (@LouisCao1029)
 * **Code Contributions:**
-    *
+    * Adding scoring rubric for response (PR #84, Issue#37) 
+    * refactoring .txt and hardcoded prompts into JSON (PR #96, Issue #78)
 * **Other Contributions:**
-    *
+    * Reviewed teammates' pull requests and provided feedback 
 
 ### Name (@github-username)
 * **Code Contributions:**
